@@ -1,0 +1,15 @@
+# este .yaml criar um cluster com 03 nodes salvar o arquivo executar no powershell
+
+# kind-multi-node-config.yaml
+kind: Cluster
+apiVersion: kind.x-k8s.io/v1alpha4
+name: my-multi-node-cluster
+nodes:
+- role: control-plane
+- role: worker
+- role: worker
+# Adicione mais nós worker se precisar
+
+
+# para criar o cluster execute o comando abaixo no shell
+# kind create cluster --config cluster-kind.yaml

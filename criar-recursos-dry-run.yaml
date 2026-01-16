@@ -1,0 +1,9 @@
+
+
+
+# criar pod 
+# kubectl run -n gerion web-server --image nginx --port 80 --dry-run=client -o yaml > ./pod-web-server.yaml
+
+
+# criar deployment com 10 replicas web-server nginx expose port:80
+# kubectl create deployment app-mobile --image nginx --replicas 10 -n gerion --port 80 --dry-run=client -o yaml > ./deploy-app-mobile.yaml
